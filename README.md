@@ -1,169 +1,102 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,20:0d0221,50:0a0a2e,80:000d1a,100:000000&height=320&section=header&text=ANIKET%20MOTIWAL&fontSize=62&fontColor=a78bfa&animation=twinkling&fontAlignY=42&desc=FULL%20STACK%20DEVELOPER%20%E2%80%A2%20INDUSTRIAL%20IoT%20ENGINEER%20%E2%80%A2%20IIT%20ROORKEE&descSize=13&descAlignY=64&descColor=67e8f9&stroke=7c3aed&strokeWidth=3"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f2a44,100:3b82f6&height=200&section=header&text=Aniket%20Motiwal&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Software%20Engineer%20%C2%B7%20Industry%204.0%20%C2%B7%20IIT%20Roorkee&descSize=16&descAlignY=60&descColor=cbd5e1" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=16&pause=600&color=A855F7&center=true&vCenter=true&width=720&height=45&lines=Building+TechSarthi+%E2%80%94+Smart+Manufacturing+SaaS+Platform;Real-time+MQTT+%7C+IoT+Sensor+Pipelines+%7C+Edge+Computing;AI-Powered+OEE+Dashboards+%7C+Anomaly+Detection;AWS+EC2+%7C+Lambda+%7C+RDS+%7C+Auto-scaling+%7C+S3;Industry+4.0+%7C+Smart+Factory+Automation;Open+to+Opportunities+%7C+IIT+Roorkee+Project+Assistant" />
+**I build secure, workflow-driven software for institutes and smart factories:**
+**REST APIs, RBAC portals and production web platforms, plus PLC, cobot and machine-vision integration on the shop floor.**
 
-<br/>
+[![Portfolio](https://img.shields.io/badge/Portfolio-aniketmotiwal.vercel.app-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://aniketmotiwal.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Aniket%20Motiwal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aniket-motiwal-44a043342/)
+[![Email](https://img.shields.io/badge/Email-aniketmotiwalmca%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aniketmotiwalmca@gmail.com)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-AniketMotiwal-0d0d1a?style=for-the-badge&logo=linkedin&logoColor=0A66C2&labelColor=0d0d1a&color=0d0d1a)](https://linkedin.com/in/aniketmotiwal)
-[![GitHub](https://img.shields.io/badge/GitHub-@AniketMotiwal-0d0d1a?style=for-the-badge&logo=github&logoColor=white&labelColor=0d0d1a)](https://github.com/AniketMotiwal)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Now-0d0d1a?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d0d1a)](https://your-portfolio.dev)
-[![Email](https://img.shields.io/badge/Email-Say_Hi-0d0d1a?style=for-the-badge&logo=gmail&logoColor=EA4335&labelColor=0d0d1a)](mailto:your@email.com)
-
-</div>
-
-<br/>
-
----
-
-<div align="center">
-
-```
-╔═══════════════════════════════════════════════════════════════════╗
-║                                                                   ║
-║        █████╗ ███╗  ██╗██╗██╗  ██╗███████╗████████╗             ║
-║       ██╔══██╗████╗ ██║██║██║ ██╔╝██╔════╝╚══██╔══╝             ║
-║       ███████║██╔██╗██║██║█████╔╝ █████╗     ██║                ║
-║       ██╔══██║██║╚████║██║██╔═██╗ ██╔══╝     ██║                ║
-║       ██║  ██║██║  ███║██║██║  ██╗███████╗   ██║                ║
-║       ╚═╝  ╚═╝╚═╝  ╚══╝╚═╝╚═╝  ╚═╝╚══════╝   ╚═╝                ║
-║                                                                   ║
-║    [ FULL STACK  ×  INDUSTRIAL IoT  ×  INDIA  ×  IIT ROORKEE ]   ║
-╚═══════════════════════════════════════════════════════════════════╝
-```
+`Open to Full-Stack · Backend · SDE · Industry 4.0 / Automation roles` &nbsp;·&nbsp; 📍 Roorkee, Uttarakhand, India
 
 </div>
 
 ---
 
-## `> system.identify()`
+### 👨‍💻 About me
 
-```typescript
-const ANIKET_MOTIWAL = {
-  name        : "Aniket Motiwal",
-  role        : ["Full Stack Developer", "Industrial IoT Engineer"],
-  affiliation : "IIT Roorkee — Project Assistant",
-  location    : "India",
-  status      : "Open to Opportunities",
+- 🏭 **Digital Information Manager, Full-Stack Developer** at **AARTI Foundation**, an industry accelerator founded by IIT Roorkee faculty. I own end-to-end delivery of institute platforms and the software side of the **iFactory Industry 4.0 lab**.
+- 🎓 Previously **Project Associate at SRIC, IIT Roorkee**, where I built a 5-level RBAC research-proposal portal that cut processing time from **days to minutes**.
+- 📚 MCA, Graphic Era Hill University. Currently pursuing the **Advanced Certification in Data Science & AI**, IIT Roorkee (iHUB DivyaSampark).
 
-  currentMission: "Building TechSarthi → Smart Manufacturing SaaS",
+### 📈 Impact
 
-  expertise: {
-    iot      : ["MQTT", "Edge Computing", "Real-time Sensor Pipelines", "OEE Analytics"],
-    frontend : ["React", "Next.js", "TypeScript", "Tailwind CSS"],
-    backend  : ["Node.js", "Express", "Python", "REST APIs"],
-    cloud    : ["AWS EC2", "S3", "Lambda", "RDS", "Auto-scaling"],
-    database : ["MySQL", "PostgreSQL"],
-    devops   : ["Docker", "Git", "Postman"],
-  },
-
-  passion: "Turning factory floors into data goldmines",
-} as const;
-```
+| | |
+|---|---|
+| ⚡ **Days → minutes** | proposal processing at SRIC, IIT Roorkee (multi-level RBAC + digital signatures) |
+| 🚀 **30% faster UI** | component-level optimisation and caching across institute platforms |
+| 🧩 **25% less dev time** | shared UI component library adopted across projects |
+| 🔌 **25% lower API latency** | caching and optimised SQL queries (Techax Labs) |
 
 ---
 
-## `> techsarthi.status()`
+### 🛠️ Featured work
 
-<div align="center">
-
-```
-┌─────────────────────────────────────────────────────────────────────┐
-│                                                                     │
-│    TECHSARTHI — Smart Manufacturing SaaS Platform                  │
-│    Industry 4.0 · Real-time IoT · AI-Powered Analytics             │
-│                                                                     │
-├─────────────────────┬───────────────────────────────────────────────┤
-│  IoT Ingestion      │  Real-time MQTT sensor data → cloud pipeline  │
-│  AI Dashboard       │  Live OEE · Anomaly detection · KPIs          │
-│  AWS Native         │  EC2 · S3 · Lambda · RDS · Auto-scaling       │
-│  Multi-Tenant       │  Org isolation · RBAC · Secure data           │
-│  Predictive AI      │  Downtime alerts · Production intelligence    │
-│  Edge Computing     │  Low-latency local processing before cloud    │
-│  Industry 4.0       │  Smart Factory · Digital Twin ready            │
-└─────────────────────┴───────────────────────────────────────────────┘
-```
-
-</div>
+| Project | What it is | Stack | Links |
+|---|---|---|---|
+| **ICTWM 3.0 Conference Website** | International conference site for IIT Roorkee (Mar 2027): hero slider, countdown, tracks, fees, committee | Next.js 16 · TypeScript · Tailwind v4 | [Live](https://ictwm-3-iitr.vercel.app) · [Code](https://github.com/AniketMotiwal/ictwm-3-iitr) |
+| **Vision 2047 Conference Website** | Official website of the 2nd International Conference on Vision 2047, IIT Roorkee × Swadeshi Shodh Sansthan | Next.js · React · Tailwind | [Live](https://vision2047.iitr.ac.in) · [Code](https://github.com/AniketMotiwal/Vison-2047-International-conference) |
+| **TechSarthi 2.0** | B2G industry–academia portal with RBAC across 4 entry points and an enforced workflow state machine | Next.js · Node.js · Express · MongoDB | Private |
+| **SRIC Proposal Automation Portal** | 5-level approval workflow (Faculty → HOD → DA → Dean → ADII) with SigniFi digital signatures | Express · SQL Server · Docker | Private (IIT Roorkee) |
+| **BlogWorld** | MERN blogging app with RBAC, JWT auth and full CRUD | React · Node.js · Express · MySQL | [Code](https://github.com/AniketMotiwal/blogword) |
+| **AI Clothing Recommendation** | CNN/ResNet50 apparel classifier served as a real-time inference API | Python · TensorFlow · FastAPI · Docker | — |
+| **Portfolio** | Personal site with an in-browser content editor | HTML · JavaScript | [Live](https://aniketmotiwal.vercel.app) · [Code](https://github.com/AniketMotiwal/MYPORTFOLIO) |
 
 ---
 
-## `> cat .tech_arsenal`
+### 🧰 Tech stack
 
-<div align="center">
+**Frontend:**
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
-### Frontend
-![Next.js](https://img.shields.io/badge/Next.js-000?style=for-the-badge&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/React-0d0d1a?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-0d0d1a?style=for-the-badge&logo=typescript&logoColor=3178C6)
-![Tailwind](https://img.shields.io/badge/Tailwind-0d0d1a?style=for-the-badge&logo=tailwind-css&logoColor=06B6D4)
-![JavaScript](https://img.shields.io/badge/JavaScript-0d0d1a?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+**Backend & data:**
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
 
-### Backend & Cloud
-![Node.js](https://img.shields.io/badge/Node.js-0d0d1a?style=for-the-badge&logo=node.js&logoColor=339933)
-![Python](https://img.shields.io/badge/Python-0d0d1a?style=for-the-badge&logo=python&logoColor=3776AB)
-![Express](https://img.shields.io/badge/Express-0d0d1a?style=for-the-badge&logo=express&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-0d0d1a?style=for-the-badge&logo=amazon-aws&logoColor=FF9900)
-![Docker](https://img.shields.io/badge/Docker-0d0d1a?style=for-the-badge&logo=docker&logoColor=2496ED)
+**AI / ML:**
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 
-### Database & IoT
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d0d1a?style=for-the-badge&logo=postgresql&logoColor=4169E1)
-![MySQL](https://img.shields.io/badge/MySQL-0d0d1a?style=for-the-badge&logo=mysql&logoColor=4479A1)
-![MQTT](https://img.shields.io/badge/MQTT-0d0d1a?style=for-the-badge&logo=eclipse-mosquitto&logoColor=a855f7)
-![Redis](https://img.shields.io/badge/Redis-0d0d1a?style=for-the-badge&logo=redis&logoColor=DC382D)
+**DevOps:**
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
 
-</div>
-
----
-
-## `> git analytics --deep`
-
-<div align="center">
-
-<img height="185" src="https://github-readme-stats.vercel.app/api?username=AniketMotiwal&show_icons=true&hide_border=true&bg_color=050010&title_color=a855f7&icon_color=06b6d4&text_color=c4b5fd&ring_color=7c3aed&count_private=true&include_all_commits=true&custom_title=Aniket's+GitHub+Stats"/>
-&nbsp;
-<img height="185" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AniketMotiwal&layout=compact&hide_border=true&bg_color=050010&title_color=a855f7&text_color=c4b5fd&langs_count=8"/>
-
-<br/><br/>
-
-<img width="68%" src="https://github-readme-streak-stats.herokuapp.com?user=AniketMotiwal&hide_border=true&background=050010&ring=7c3aed&fire=a855f7&currStreakLabel=c4b5fd&stroke=1a1a35&dates=4b5563&sideLabels=c4b5fd&currStreakNum=ffffff&sideNums=a855f7"/>
-
-</div>
+**Industry 4.0:** PLC programming · HMI integration · Cobot programming · Machine vision · AMR deployment · Industrial networking & firewalls
 
 ---
 
-## `> git log --graph --all`
+### 💼 Experience
 
-<div align="center">
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=AniketMotiwal&bg_color=050010&color=a855f7&line=7c3aed&point=06b6d4&hide_border=true&area=true&area_color=1a0533&custom_title=Aniket's+Contribution+Timeline"/>
-</div>
-
----
-
-## `> achievements --unlock-all`
-
-<div align="center">
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=AniketMotiwal&theme=darkhub&no-frame=true&no-bg=true&margin-w=5&column=7"/>
-</div>
+**AARTI Foundation** (IIT Roorkee-affiliated industry accelerator), *Digital Information Manager, Full-Stack Developer* · Apr 2026 – Present
+**SRIC, IIT Roorkee**, *Project Associate* · Nov 2024 – Mar 2026
+**Techax Labs LLP**, *Full Stack Developer Intern* · Apr 2024 – Aug 2024
+**Cognifyz Technologies**, *Web Development Intern* · Feb 2024
 
 ---
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,25:0a0033,50:000d2e,75:001a0a,100:000000&height=130&section=footer&animation=twinkling"/>
+💬 **Hiring for full-stack or Industry 4.0 work? Let's talk.** I usually reply within a day.
 
-```
-╔═══════════════════════════════════════════════════════════════╗
-║                                                               ║
-║   "The factory of the future will run on data.               ║
-║    I'm writing the code that makes it happen."               ║
-║                                        — Aniket Motiwal      ║
-╚═══════════════════════════════════════════════════════════════╝
-```
-
-![Visitor Count](https://komarev.com/ghpvc/?username=AniketMotiwal&style=for-the-badge&color=7c3aed&labelColor=0d0d1a&label=PROFILE+VIEWS)
-
-**Star karo agar kaam aaya!** &nbsp;·&nbsp; **Collaborations welcome** &nbsp;·&nbsp; **Let's build Industry 4.0 together**
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:3b82f6,50:1f2a44,100:0d1117&height=100&section=footer" />
 
 </div>
